@@ -1,0 +1,34 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #1a1a2e;
+}
+
+#tablero {
+  display: grid;
+  grid-template-columns: repeat(8, 80px);
+  grid-template-rows: repeat(8, 80px);
+  border: 4px solid #5c3d11;
+}
+
+.casilla {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 48px;
+  cursor: default;
+}
+
+/*colores para la casilla*/
+.blanca {
+  background-color: #f0d9b5;
+}
+
+.negra {
+  background-color: #b58863;
+}
